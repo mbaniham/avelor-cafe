@@ -1,0 +1,898 @@
+.menuPage {
+  min-height: 100vh;
+  background: #1c130f;
+  color: #f5f0e8;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 570px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+
+  background:
+    linear-gradient(
+      rgba(20, 13, 10, 0.55),
+      rgba(20, 13, 10, 0.82)
+    ),
+    url("/coffee-hero.jpg");
+
+  background-size: cover;
+  background-position: center;
+}
+
+.heroContent {
+  max-width: 750px;
+  padding: 40px 25px;
+}
+
+.eyebrow {
+  color: #d6b77c;
+  font-size: 10px;
+  letter-spacing: 6px;
+}
+
+.heroContent h1 {
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(70px, 10vw, 115px);
+  font-weight: 400;
+  color: #f5f0e8;
+  line-height: 1;
+  margin: 25px 0;
+}
+
+.heroContent h1 em {
+  color: #d6b77c;
+}
+
+.heroContent p {
+  max-width: 470px;
+  margin: auto;
+  color: #e2d5c5;
+  font-size: 13px;
+  line-height: 2.1;
+}
+
+.heroLine {
+  display: block;
+  width: 65px;
+  height: 1px;
+  background: #c6a46d;
+  margin: 35px auto;
+}
+
+/* COLLECTION */
+
+.collection {
+  padding: 115px 8%;
+  background:
+    radial-gradient(
+      ellipse at top,
+      #38261c 0%,
+      #241711 45%,
+      #1a110d 100%
+    );
+}
+
+.sectionHeading {
+  text-align: center;
+  margin-bottom: 75px;
+}
+
+.sectionHeading > span {
+  color: #c6a46d;
+  font-size: 9px;
+  letter-spacing: 5px;
+}
+
+.sectionHeading h2 {
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(45px, 6vw, 72px);
+  font-weight: 400;
+  color: #f5f0e8;
+  margin: 20px 0;
+}
+
+.sectionHeading h2 em {
+  color: #d6b77c;
+}
+
+.sectionHeading p {
+  color: #b7a797;
+  font-size: 12px;
+  letter-spacing: 0.5px;
+  line-height: 2;
+}
+
+/* MENU GRID */
+
+.menuGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+  max-width: 1250px;
+  margin: auto;
+}
+
+.menuCard {
+  background: #2a1d16;
+  border: 1px solid rgba(198, 164, 109, 0.17);
+  transition: 0.45s ease;
+}
+
+.menuCard:hover {
+  transform: translateY(-10px);
+  border-color: rgba(198, 164, 109, 0.6);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+}
+
+/* IMAGE */
+
+.imageWrapper {
+  height: 370px;
+  position: relative;
+  overflow: hidden;
+}
+
+.imageWrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.8s ease;
+  filter: brightness(0.85);
+}
+
+.menuCard:hover .imageWrapper img {
+  transform: scale(1.07);
+  filter: brightness(1);
+}
+
+.number {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  color: #f5f0e8;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 25px;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+}
+
+/* CONTENT */
+
+.cardContent {
+  padding: 32px 28px;
+}
+
+.category {
+  color: #c6a46d;
+  font-size: 8px;
+  letter-spacing: 3px;
+}
+
+.cardContent h3 {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 37px;
+  font-weight: 400;
+  color: #f5f0e8;
+  margin: 15px 0;
+}
+
+.cardContent p {
+  min-height: 65px;
+  color: #b9aa9b;
+  font-size: 11px;
+  line-height: 2;
+}
+
+.cardBottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid rgba(198, 164, 109, 0.2);
+  margin-top: 27px;
+  padding-top: 20px;
+}
+
+.cardBottom > span:first-child {
+  color: #c6a46d;
+  font-size: 8px;
+  letter-spacing: 2px;
+}
+
+.plus {
+  color: #d6b77c;
+  font-size: 20px;
+  transition: 0.3s;
+}
+
+.menuCard:hover .plus {
+  transform: translate(4px, -4px);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .menuGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .hero {
+    min-height: 480px;
+  }
+
+  .collection {
+    padding: 80px 6%;
+  }
+
+  .menuGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .imageWrapper {
+    height: 330px;
+  }
+
+  .sectionHeading {
+    margin-bottom: 45px;
+  }
+}
+
+
+/* BEYOND COFFEE - LUXURY EDITION */
+
+.beyond {
+  position: relative;
+  min-height: 680px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background: #160f0c;
+}
+
+/* IMAGE */
+
+.beyondImage {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.beyondImage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 48%;
+  display: block;
+  filter: brightness(0.48);
+  transform: scale(1.02);
+  transition: transform 1.2s ease;
+}
+
+.beyond:hover .beyondImage img {
+  transform: scale(1.07);
+}
+
+/* DARK CINEMATIC OVERLAY */
+
+.beyond::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(20, 13, 10, 0.97) 0%,
+      rgba(20, 13, 10, 0.88) 38%,
+      rgba(20, 13, 10, 0.35) 100%
+    ),
+    linear-gradient(
+      0deg,
+      rgba(20, 13, 10, 0.45),
+      transparent 45%
+    );
+}
+
+/* CONTENT */
+
+.beyondContent {
+  position: relative;
+  z-index: 2;
+
+  width: 100%;
+  max-width: 1250px;
+  margin: auto;
+  padding: 120px 8%;
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.beyondContent > span {
+  color: #d6b77c;
+  font-family: "DM Sans", sans-serif;
+  font-size: 9px;
+  font-weight: 500;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.beyondContent > span::before {
+  content: "";
+  width: 38px;
+  height: 1px;
+  background: #c6a46d;
+}
+
+/* HEADING */
+
+.beyondContent h2 {
+  color: #f5f0e8;
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(75px, 10vw, 125px);
+  font-weight: 400;
+  line-height: 0.95;
+  letter-spacing: -2px;
+
+  margin: 35px 0;
+}
+
+.beyondContent h2 em {
+  display: block;
+  color: #d6b77c;
+  font-weight: 400;
+  font-style: italic;
+  margin-left: 65px;
+}
+
+/* DESCRIPTION */
+
+.beyondContent p {
+  max-width: 440px;
+  color: #d0c1b1;
+
+  font-family: "DM Sans", sans-serif;
+  font-size: 12px;
+  font-weight: 300;
+  line-height: 2.4;
+  letter-spacing: 0.4px;
+}
+
+/* GOLD DECORATION */
+
+.beyondLine {
+  width: 85px;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    #d6b77c,
+    rgba(214, 183, 124, 0.1)
+  );
+
+  margin: 35px 0;
+}
+
+/* BUTTON */
+
+.beyondContent a {
+  min-width: 220px;
+  padding: 17px 22px;
+
+  display: inline-flex;
+  justify-content: space-between;
+  align-items: center;
+
+  border: 1px solid rgba(214, 183, 124, 0.65);
+
+  color: #d6b77c;
+  font-family: "DM Sans", sans-serif;
+  font-size: 9px;
+  font-weight: 500;
+  letter-spacing: 2.5px;
+  text-decoration: none;
+
+  transition: all 0.4s ease;
+}
+
+.beyondContent a span {
+  font-size: 16px;
+  transition: transform 0.4s ease;
+}
+
+.beyondContent a:hover {
+  background: #d6b77c;
+  color: #1c130f;
+  border-color: #d6b77c;
+  padding-left: 28px;
+  padding-right: 28px;
+}
+
+.beyondContent a:hover span {
+  transform: translate(4px, -4px);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 700px) {
+  .beyond {
+    min-height: 620px;
+  }
+
+  .beyond::before {
+    background: rgba(20, 13, 10, 0.78);
+  }
+
+  .beyondContent {
+    padding: 90px 8%;
+  }
+
+  .beyondContent > span {
+    font-size: 8px;
+    letter-spacing: 3px;
+  }
+
+  .beyondContent h2 {
+    font-size: 75px;
+  }
+
+  .beyondContent h2 em {
+    margin-left: 25px;
+  }
+
+  .beyondContent p {
+    font-size: 11px;
+  }
+}
+
+
+/* LUXURY MENU CATEGORY NAVIGATION */
+
+.categoryLinks {
+  width: 100%;
+  max-width: 1050px;
+  margin: 55px auto 0;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0;
+
+  border-top: 1px solid rgba(214, 183, 124, 0.35);
+  border-bottom: 1px solid rgba(214, 183, 124, 0.35);
+
+  background: rgba(28, 19, 15, 0.38);
+  backdrop-filter: blur(8px);
+}
+
+.categoryLinks a {
+  position: relative;
+  flex: 1;
+  min-width: 145px;
+
+  padding: 23px 15px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  color: #e7d9c5;
+  font-family: "DM Sans", sans-serif;
+  font-size: 9px;
+  font-weight: 500;
+  letter-spacing: 2.5px;
+
+  text-decoration: none;
+  white-space: nowrap;
+
+  transition:
+    color 0.4s ease,
+    background 0.4s ease;
+}
+
+/* GOLD SEPARATORS */
+
+.categoryLinks a:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: 30%;
+  height: 40%;
+  width: 1px;
+  background: rgba(214, 183, 124, 0.3);
+}
+
+/* GOLD UNDERLINE */
+
+.categoryLinks a::before {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+
+  width: 0;
+  height: 2px;
+
+  background: #d6b77c;
+  transform: translateX(-50%);
+
+  transition: width 0.4s ease;
+}
+
+.categoryLinks a:hover {
+  color: #e8c98f;
+  background: rgba(214, 183, 124, 0.07);
+}
+
+.categoryLinks a:hover::before {
+  width: 55%;
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+  .categoryLinks {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    margin-top: 35px;
+  }
+
+  .categoryLinks a {
+    min-width: 0;
+    padding: 19px 8px;
+    font-size: 8px;
+    letter-spacing: 1.5px;
+  }
+
+  .categoryLinks a:not(:last-child)::after {
+    display: none;
+  }
+
+  .categoryLinks a:nth-child(odd) {
+    border-right: 1px solid rgba(214, 183, 124, 0.2);
+  }
+
+  .categoryLinks a {
+    border-bottom: 1px solid rgba(214, 183, 124, 0.2);
+  }
+
+  .categoryLinks a:last-child {
+    grid-column: 1 / -1;
+    border-bottom: none;
+  }
+}
+
+.price {
+  color: #e4c58e;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 19px;
+  letter-spacing: 0.5px;
+}
+
+
+.drinksSection {
+  position: relative;
+  padding: 130px 8%;
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(112, 76, 48, 0.18), transparent 65%),
+    #241711;
+  border-top: 1px solid rgba(214, 183, 124, 0.12);
+}
+
+.drinksGrid {
+  max-width: 1250px;
+  margin: 75px auto 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.drinkCard {
+  position: relative;
+  min-height: 310px;
+  padding: 42px 34px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.045),
+    rgba(255, 255, 255, 0.012)
+  );
+  border: 1px solid rgba(214, 183, 124, 0.2);
+  transition: transform 0.4s ease, border-color 0.4s ease,
+    background 0.4s ease;
+}
+
+.drinkCard:hover {
+  transform: translateY(-8px);
+  border-color: rgba(214, 183, 124, 0.65);
+  background: rgba(214, 183, 124, 0.055);
+}
+
+.drinkNumber {
+  margin-bottom: 38px;
+  color: rgba(214, 183, 124, 0.55);
+  font-family: "Cormorant Garamond", serif;
+  font-size: 17px;
+}
+
+.drinkCategory {
+  margin-bottom: 13px;
+  color: #c5a46d;
+  font-size: 9px;
+  letter-spacing: 2.5px;
+}
+
+.drinkCard h3 {
+  margin: 0 0 15px;
+  color: #f5eee4;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 34px;
+  font-weight: 400;
+}
+
+.drinkCard p {
+  max-width: 310px;
+  margin: 0 0 28px;
+  color: #b9aa9b;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.drinkCard .price {
+  margin-top: auto;
+  padding-top: 18px;
+  border-top: 1px solid rgba(214, 183, 124, 0.2);
+  width: 100%;
+}
+
+@media (max-width: 900px) {
+  .drinksGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .drinksSection {
+    padding: 85px 6%;
+  }
+
+  .drinksGrid {
+    grid-template-columns: 1fr;
+    margin-top: 45px;
+  }
+
+  .drinkCard {
+    min-height: 280px;
+    padding: 32px 26px;
+  }
+}
+
+
+.dessertsSection {
+  position: relative;
+  padding: 145px 8%;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 50% 10%, rgba(157, 111, 66, 0.16), transparent 55%),
+    linear-gradient(180deg, #1c120e 0%, #291a13 55%, #1c120e 100%);
+  border-top: 1px solid rgba(214, 183, 124, 0.2);
+}
+
+.dessertsSection::before {
+  content: "PATISSERIE";
+  position: absolute;
+  top: 90px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: rgba(214, 183, 124, 0.035);
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(80px, 15vw, 190px);
+  letter-spacing: 15px;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.dessertsSection .sectionHeading {
+  position: relative;
+  z-index: 1;
+  margin-bottom: 75px;
+}
+
+.dessertsSection .sectionHeading > span {
+  color: #d6b77c;
+  letter-spacing: 4px;
+}
+
+.dessertsSection .sectionHeading h2 {
+  color: #f5eee4;
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(48px, 6vw, 76px);
+  font-weight: 400;
+}
+
+.dessertsSection .sectionHeading h2 em {
+  color: #d6b77c;
+  font-weight: 400;
+}
+
+.dessertsSection .sectionHeading p {
+  color: #b9aa9b;
+}
+
+.dessertsSection .drinksGrid {
+  position: relative;
+  z-index: 1;
+  max-width: 1250px;
+  margin: 0 auto;
+  gap: 30px;
+}
+
+.dessertsSection .drinkCard {
+  min-height: 360px;
+  padding: 45px 35px;
+  background: linear-gradient(
+    145deg,
+    rgba(235, 211, 174, 0.09),
+    rgba(255, 255, 255, 0.015)
+  );
+  border: 1px solid rgba(214, 183, 124, 0.25);
+  transition: transform 0.5s ease, border-color 0.5s ease,
+    box-shadow 0.5s ease;
+}
+
+.dessertsSection .drinkCard:hover {
+  transform: translateY(-12px);
+  border-color: #c5a46d;
+  box-shadow: 0 20px 55px rgba(0, 0, 0, 0.3);
+}
+
+.dessertsSection .drinkNumber {
+  color: #d6b77c;
+  font-size: 21px;
+}
+
+.dessertsSection .drinkCategory {
+  color: #d6b77c;
+  letter-spacing: 3px;
+}
+
+.dessertsSection .drinkCard h3 {
+  color: #f3e6d3;
+  font-size: 38px;
+}
+
+.dessertsSection .drinkCard p {
+  color: #c0b09e;
+  line-height: 2;
+}
+
+.dessertsSection .drinkCard .price {
+  color: #e4c58e;
+  border-top-color: rgba(214, 183, 124, 0.35);
+  font-size: 22px;
+}
+
+@media (max-width: 600px) {
+  .dessertsSection {
+    padding: 95px 6%;
+  }
+
+  .dessertsSection .sectionHeading {
+    margin-bottom: 45px;
+  }
+
+  .dessertsSection .drinkCard {
+    min-height: 300px;
+    padding: 35px 27px;
+  }
+}
+
+.menuClosing {
+  position: relative;
+  padding: 145px 25px;
+  text-align: center;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at center, rgba(151, 106, 62, 0.2), transparent 65%),
+    linear-gradient(135deg, #2b1b13, #1c120e);
+  border-top: 1px solid rgba(214, 183, 124, 0.2);
+}
+
+.menuClosing::before,
+.menuClosing::after {
+  content: "";
+  position: absolute;
+  width: 220px;
+  height: 220px;
+  border: 1px solid rgba(214, 183, 124, 0.12);
+  transform: rotate(45deg);
+}
+
+.menuClosing::before {
+  top: -130px;
+  left: -100px;
+}
+
+.menuClosing::after {
+  right: -100px;
+  bottom: -130px;
+}
+
+.menuClosing > span {
+  display: block;
+  margin-bottom: 28px;
+  color: #d6b77c;
+  font-size: 10px;
+  letter-spacing: 5px;
+}
+
+.menuClosing h2 {
+  margin: 0;
+  color: #f5eee4;
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(42px, 6vw, 76px);
+  font-weight: 400;
+  line-height: 1.15;
+}
+
+.menuClosing h2 em {
+  color: #d6b77c;
+  font-weight: 400;
+}
+
+.menuClosing p {
+  max-width: 470px;
+  margin: 28px auto 38px;
+  color: #c1b09e;
+  font-size: 13px;
+  line-height: 2;
+}
+
+.menuClosing a {
+  display: inline-flex;
+  align-items: center;
+  gap: 25px;
+  padding: 17px 28px;
+  color: #241711;
+  background: #d6b77c;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-decoration: none;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.menuClosing a:hover {
+  background: #ead2a5;
+  transform: translateY(-4px);
+}
+
+.menuClosing a span {
+  font-size: 16px;
+}
+
+@media (max-width: 600px) {
+  .menuClosing {
+    padding: 100px 22px;
+  }
+
+  .menuClosing > span {
+    letter-spacing: 3px;
+  }
+}

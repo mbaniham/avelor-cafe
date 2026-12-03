@@ -1,0 +1,270 @@
+.storyPage {
+  background: #1c130f;
+  color: #f5eee5;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 760px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding: 120px 12%;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(20, 12, 8, 0.96) 0%,
+      rgba(20, 12, 8, 0.75) 48%,
+      rgba(20, 12, 8, 0.15) 100%
+    ),
+    url('/coffee-hero.jpg');
+  background-size: cover;
+  background-position: center;
+}
+
+.heroContent {
+  max-width: 650px;
+}
+
+.heroContent > span {
+  color: #d6b77c;
+  font-size: 10px;
+  letter-spacing: 5px;
+}
+
+.hero h1 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(75px, 9vw, 120px);
+  line-height: 0.95;
+  font-weight: 400;
+  margin-top: 35px;
+}
+
+.hero h1 em,
+.intro h2 em,
+.missionContent h2 em,
+.values h2 em {
+  color: #d6b77c;
+  font-weight: 400;
+}
+
+.heroContent p {
+  max-width: 420px;
+  color: #c8b9a9;
+  font-size: 13px;
+  line-height: 2.3;
+  margin-top: 35px;
+}
+
+.heroBottom {
+  position: absolute;
+  bottom: 40px;
+  left: 12%;
+  right: 12%;
+  display: flex;
+  justify-content: space-between;
+  color: #d6b77c;
+  font-size: 9px;
+  letter-spacing: 3px;
+}
+
+/* SHARED LABEL */
+
+.label {
+  color: #d6b77c;
+  font-size: 10px;
+  letter-spacing: 5px;
+}
+
+/* INTRO */
+
+.intro {
+  padding: 140px 20px;
+  text-align: center;
+  background: #241711;
+}
+
+.intro h2,
+.values h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(55px, 7vw, 85px);
+  font-weight: 400;
+  line-height: 1.05;
+  margin-top: 30px;
+}
+
+.intro p {
+  max-width: 620px;
+  margin: 35px auto 0;
+  color: #b9a99a;
+  font-size: 13px;
+  line-height: 2.5;
+}
+
+/* MISSION */
+
+.mission {
+  min-height: 650px;
+  padding: 120px 10%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 90px;
+  background: #1c130f;
+}
+
+.missionContent {
+  max-width: 500px;
+}
+
+.missionContent h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(60px, 7vw, 88px);
+  font-weight: 400;
+  line-height: 1;
+  margin-top: 30px;
+}
+
+.missionContent p {
+  color: #b9a99a;
+  font-size: 13px;
+  line-height: 2.4;
+  margin-top: 30px;
+}
+
+.missionDecoration {
+  min-height: 430px;
+  border: 1px solid rgba(197, 164, 109, 0.4);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  background:
+    radial-gradient(
+      circle,
+      rgba(197, 164, 109, 0.13),
+      transparent 65%
+    );
+}
+
+.missionDecoration::before {
+  content: "";
+  position: absolute;
+  inset: 15px;
+  border: 1px solid rgba(197, 164, 109, 0.2);
+}
+
+.missionDecoration span {
+  font-family: 'Cormorant Garamond', serif;
+  color: #d6b77c;
+  font-size: clamp(55px, 7vw, 90px);
+  letter-spacing: 8px;
+}
+
+.missionDecoration small {
+  color: #b99b69;
+  font-size: 9px;
+  letter-spacing: 4px;
+  margin-top: 15px;
+}
+
+/* VALUES */
+
+.values {
+  padding: 130px 9%;
+  text-align: center;
+  background: #241711;
+}
+
+.valuesGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-top: 85px;
+  text-align: left;
+}
+
+.valuesGrid > div {
+  padding: 40px 30px;
+  border: 1px solid rgba(197, 164, 109, 0.2);
+  transition: 0.4s ease;
+}
+
+.valuesGrid > div:hover {
+  border-color: #c5a46d;
+  background: rgba(197, 164, 109, 0.05);
+  transform: translateY(-7px);
+}
+
+.valuesGrid span {
+  color: #c5a46d;
+  font-size: 11px;
+  letter-spacing: 3px;
+}
+
+.valuesGrid h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 35px;
+  font-weight: 400;
+  margin-top: 25px;
+}
+
+.valuesGrid p {
+  color: #b9a99a;
+  font-size: 12px;
+  line-height: 2;
+  margin-top: 15px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 800px) {
+  .mission {
+    grid-template-columns: 1fr;
+    gap: 55px;
+  }
+
+  .valuesGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero {
+    min-height: 650px;
+    padding: 100px 8%;
+  }
+
+  .hero h1 {
+    font-size: 75px;
+  }
+
+  .heroBottom {
+    left: 8%;
+    right: 8%;
+    font-size: 8px;
+    letter-spacing: 1px;
+  }
+
+  .intro {
+    padding: 100px 8%;
+  }
+
+  .mission {
+    padding: 90px 8%;
+  }
+
+  .missionDecoration {
+    min-height: 300px;
+  }
+
+  .values {
+    padding: 90px 8%;
+  }
+
+  .valuesGrid {
+    margin-top: 50px;
+  }
+}

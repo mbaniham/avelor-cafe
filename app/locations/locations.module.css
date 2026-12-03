@@ -1,0 +1,273 @@
+.locationsPage {
+  min-height: 100vh;
+  overflow: hidden;
+  background: #241711;
+  color: #f5eee4;
+}
+
+/* HERO */
+
+.hero {
+  position: relative;
+  min-height: 680px;
+  display: flex;
+  align-items: center;
+  padding: 100px 10%;
+  background:
+    linear-gradient(90deg, rgba(20, 12, 8, 0.96), rgba(20, 12, 8, 0.55)),
+    radial-gradient(ellipse at 80% 50%, rgba(157, 111, 66, 0.2), transparent 55%),
+    #241711;
+}
+
+.heroContent {
+  max-width: 750px;
+}
+
+.heroContent > span,
+.sectionHeading > span,
+.closing > span {
+  color: #d6b77c;
+  font-size: 10px;
+  letter-spacing: 4px;
+}
+
+.heroContent h1 {
+  margin: 28px 0;
+  color: #f5eee4;
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(65px, 9vw, 112px);
+  font-weight: 400;
+  line-height: 0.95;
+}
+
+.heroContent h1 em,
+.sectionHeading h2 em,
+.closing h2 em {
+  color: #d6b77c;
+  font-weight: 400;
+}
+
+.heroContent p {
+  max-width: 490px;
+  color: #c0b09e;
+  font-size: 14px;
+  line-height: 2;
+}
+
+.heroContent > a,
+.locationInfo > a,
+.closing > a {
+  display: inline-flex;
+  align-items: center;
+  gap: 25px;
+  margin-top: 35px;
+  padding-bottom: 12px;
+  color: #e2c28b;
+  border-bottom: 1px solid rgba(214, 183, 124, 0.65);
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-decoration: none;
+  transition: gap 0.3s ease;
+}
+
+.heroContent > a:hover,
+.locationInfo > a:hover,
+.closing > a:hover {
+  gap: 38px;
+}
+
+.heroContent > a span,
+.locationInfo > a span,
+.closing > a span {
+  font-size: 16px;
+}
+
+.heroBottom {
+  position: absolute;
+  right: 10%;
+  bottom: 35px;
+  left: 10%;
+  display: flex;
+  justify-content: space-between;
+  color: #a99070;
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+/* DISCOVER */
+
+.discover {
+  padding: 135px 9%;
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(112, 76, 48, 0.16), transparent 60%),
+    #1c120e;
+}
+
+.sectionHeading {
+  max-width: 750px;
+  margin: 0 auto 85px;
+  text-align: center;
+}
+
+.sectionHeading h2 {
+  margin: 25px 0;
+  color: #f5eee4;
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(48px, 6vw, 76px);
+  font-weight: 400;
+  line-height: 1.05;
+}
+
+.sectionHeading p {
+  max-width: 540px;
+  margin: 0 auto;
+  color: #b9aa9b;
+  font-size: 13px;
+  line-height: 2;
+}
+
+/* LOCATION CARD */
+
+.locationCard {
+  max-width: 1100px;
+  min-height: 430px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  background: linear-gradient(145deg, #302017, #21150f);
+  border: 1px solid rgba(214, 183, 124, 0.22);
+}
+
+.locationImage {
+  position: relative;
+  min-height: 430px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background:
+    linear-gradient(rgba(25, 15, 10, 0.35), rgba(25, 15, 10, 0.65)),
+    radial-gradient(ellipse at 50% 45%, #76583b, #302017 70%);
+}
+
+.locationImage::before {
+  content: "";
+  position: absolute;
+  inset: 25px;
+  border: 1px solid rgba(214, 183, 124, 0.35);
+}
+
+.locationImage span {
+  color: rgba(245, 238, 228, 0.8);
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(45px, 6vw, 75px);
+  letter-spacing: 8px;
+}
+
+.locationInfo {
+  padding: 65px 55px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.locationInfo > span {
+  color: #c5a46d;
+  font-size: 9px;
+  letter-spacing: 3px;
+}
+
+.locationInfo h3 {
+  margin: 25px 0 15px;
+  color: #f5eee4;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 55px;
+  font-weight: 400;
+}
+
+.locationInfo p {
+  color: #b9aa9b;
+  font-size: 13px;
+  line-height: 2;
+}
+
+.locationInfo > a {
+  margin-top: 30px;
+}
+
+/* CLOSING */
+
+.closing {
+  padding: 130px 8%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  background:
+    radial-gradient(ellipse at 50% 50%, rgba(157, 111, 66, 0.2), transparent 65%),
+    #241711;
+  border-top: 1px solid rgba(214, 183, 124, 0.15);
+}
+
+.closing h2 {
+  margin: 28px 0 10px;
+  color: #f5eee4;
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(48px, 7vw, 82px);
+  font-weight: 400;
+  line-height: 1.05;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 750px) {
+  .hero {
+    min-height: 600px;
+    padding: 90px 7%;
+  }
+
+  .heroBottom {
+    right: 7%;
+    left: 7%;
+  }
+
+  .discover {
+    padding: 90px 7%;
+  }
+
+  .sectionHeading {
+    margin-bottom: 55px;
+  }
+
+  .locationCard {
+    grid-template-columns: 1fr;
+  }
+
+  .locationImage {
+    min-height: 300px;
+  }
+
+  .locationInfo {
+    padding: 45px 30px;
+  }
+
+  .closing {
+    padding: 95px 7%;
+  }
+}
+
+@media (max-width: 450px) {
+  .heroBottom {
+    font-size: 8px;
+    letter-spacing: 1px;
+  }
+
+  .heroContent h1 {
+    font-size: 62px;
+  }
+
+  .locationInfo h3 {
+    font-size: 45px;
+  }
+}

@@ -1,37 +1,182 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ☕ AVÉLOR CAFÉ
+### ✨ Luxury Coffee House Website
 
-## Getting Started
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━➤
 
-First, run the development server:
+## 🌟 Welcome to AVÉLOR CAFÉ
+
+Welcome to **AVÉLOR CAFÉ**, a luxury multi-page coffee house website inspired by elegance, premium coffee, and beautiful moments.
+
+This project brings together modern web development and a refined visual identity, featuring cinematic imagery, elegant typography, warm espresso tones, and champagne-gold details.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━➤
+
+## 🛠️ Technologies Used
+
+- ⚛️ Next.js
+- ⚛️ React
+- 🟨 JavaScript
+- 🎨 CSS Modules
+- 🌐 HTML5
+- 🖋️ Google Fonts
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━➤
+
+## 📄 Website Pages
+
+| Page | Description | Route |
+|---|---|---|
+| 🏠 Home | Main landing page | `/` |
+| 🤎 Our Story | Brand story and philosophy | `/story` |
+| ☕ Menu | Coffee, drinks, tea, and desserts | `/menu` |
+| 📍 Locations | Discover our café destination | `/locations` |
+| 📸 Gallery | A collection of visual moments | `/gallery` |
+| ✉️ Contact | Contact information and inquiry form | `/contact` |
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━➤
+
+## 🎨 Design & Features
+
+- Luxury coffee house identity.
+- Elegant espresso, mocha, cream, and champagne-gold palette.
+- Cinematic hero sections.
+- Refined typography using Cormorant Garamond and DM Sans.
+- Modern layouts and elegant visual details.
+- Smooth hover interactions.
+- Consistent navigation across all pages.
+- Reusable Navbar and Footer components.
+- Responsive layouts for different screen sizes.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━➤
+
+## ☕ Menu Experience
+
+Explore a carefully presented selection of:
+
+- Signature Coffee
+- Hot Drinks
+- Cold Drinks
+- Tea Selection
+- Desserts
+
+Each category has its own dedicated section, creating a smooth and enjoyable browsing experience.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━➤
+
+## 📱 Responsive Design
+
+Designed to provide an elegant browsing experience across:
+
+- 💻 Desktop
+- 🖥️ Laptop
+- 📱 Mobile
+- 📲 Tablet
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━➤
+
+## 📂 Project Structure
+
+```text
+avelor-cafe/
+│
+├── app/
+│   ├── components/
+│   │   ├── Navbar.js
+│   │   ├── Navbar.module.css
+│   │   ├── Footer.js
+│   │   └── Footer.module.css
+│   │
+│   ├── story/
+│   ├── menu/
+│   ├── locations/
+│   ├── gallery/
+│   ├── contact/
+│   │
+│   ├── page.js
+│   ├── layout.js
+│   └── globals.css
+│
+├── public/
+│   └── Images & Assets
+│
+├── package.json
+├── package-lock.json
+└── README.md
+```
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━➤
+
+## 🚀 Getting Started
+
+Follow these steps to run the project locally.
+
+### 1️⃣ Install Dependencies
+
+```bash
+npm install
+```
+
+### 2️⃣ Start Development Server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 3️⃣ Open in Browser
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+```text
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━➤
 
-## Learn More
+## ⚙️ Production Build
 
-To learn more about Next.js, take a look at the following resources:
+Create an optimized production build:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+npm run build
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Start the production server:
 
-## Deploy on Vercel
+```bash
+npm start
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━➤
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
-# avelor-cafe
+## 📝 Development Notes
+
+- Built as a front-end website showcase.
+- The contact form is currently a front-end interface and is not connected to an email service.
+- Gallery images and location details can be updated as the project develops.
+- Shared components maintain a consistent experience across all pages.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━➤
+
+## 🤎 Project Philosophy
+
+**AVÉLOR CAFÉ**
+
+*The Art of Slow Coffee.*
+
+A refined coffee experience, crafted for moments that matter.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━➤
+
+## 👩🏻‍💻 Developer
+
+**Designed & Developed by**
+
+### —--- Mudhi BaniHammad 🦢🤍 ---—
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━➤
+
+### 🏷️ Technologies & Tags
+
+`Next.js` `React` `JavaScript` `CSS Modules` `Luxury Website` `Coffee House` `Responsive Design`
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━➤
+
+**Thank you for visiting AVÉLOR CAFÉ! ☕🤎**

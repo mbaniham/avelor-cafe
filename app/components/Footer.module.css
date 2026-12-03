@@ -1,0 +1,121 @@
+.footer {
+  position: relative;
+  padding: 85px 8% 25px;
+  background: #160e0a;
+  border-top: 1px solid rgba(214, 183, 124, 0.25);
+}
+
+.footerMain {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding-bottom: 65px;
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
+  gap: 55px;
+}
+
+.footerBrand .logo {
+  display: inline-block;
+  color: #e2c28b;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 38px;
+  letter-spacing: 5px;
+  text-decoration: none;
+}
+
+.footerBrand > span {
+  display: block;
+  margin-top: 3px;
+  color: #a99070;
+  font-size: 9px;
+  letter-spacing: 4px;
+}
+
+.footerBrand p,
+.footerVisit p {
+  max-width: 270px;
+  margin-top: 25px;
+  color: #a99a8b;
+  font-size: 12px;
+  line-height: 2;
+}
+
+.footerLinks,
+.footerVisit {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.footerLinks h3,
+.footerVisit h3 {
+  margin: 10px 0 25px;
+  color: #d6b77c;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 3px;
+}
+
+.footerLinks a {
+  margin-bottom: 15px;
+  color: #b8aa9c;
+  font-size: 12px;
+  text-decoration: none;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.footerLinks a:hover {
+  color: #e2c28b;
+  transform: translateX(5px);
+}
+
+.footerVisit > a {
+  margin-top: 20px;
+  padding-bottom: 8px;
+  color: #e2c28b;
+  border-bottom: 1px solid #a99070;
+  font-size: 9px;
+  letter-spacing: 2px;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footerVisit > a:hover {
+  color: #fff0d2;
+}
+
+.footerBottom {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding-top: 25px;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  border-top: 1px solid rgba(214, 183, 124, 0.15);
+  color: #827568;
+  font-size: 9px;
+  letter-spacing: 1.5px;
+}
+
+@media (max-width: 900px) {
+  .footerMain {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 45px;
+  }
+}
+
+@media (max-width: 550px) {
+  .footer {
+    padding: 65px 7% 25px;
+  }
+
+  .footerMain {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .footerBottom {
+    flex-direction: column;
+    line-height: 1.8;
+  }
+}
